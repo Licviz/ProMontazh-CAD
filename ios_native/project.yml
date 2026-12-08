@@ -1,0 +1,51 @@
+name: Promontazh
+options:
+  bundleIdPrefix: com.promontazh
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "5.3.0"
+    CURRENT_PROJECT_VERSION: "138"
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  Promontazh:
+    type: application
+    platform: iOS
+    sources:
+      - path: Promontazh
+        excludes:
+          - "WebApp/**"
+      - path: Promontazh/WebApp
+        type: folder
+        buildPhase: resources
+    info:
+      path: Promontazh/Info.plist
+      properties:
+        CFBundleDisplayName: "ПРОмонтаж"
+        CFBundleName: "ПРОмонтаж"
+        CFBundleShortVersionString: "5.3.0"
+        CFBundleVersion: "138"
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIFileSharingEnabled: true
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.promontazh.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

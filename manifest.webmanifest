@@ -1,0 +1,39 @@
+{
+  "id": "./index.html",
+  "name": "ПРОмонтаж — Инженерный 2D/3D CAD и Смета",
+  "short_name": "ПРОмонтаж",
+  "description": "Инженерное 2D/3D BIM-проектирование СКС, СОУЭ, АПС, СВН, ОВиК, ЭОМ, ПНР и расчёт смет по ГОСТ/СП на iPhone, iPad, Android и ПК.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "categories": [
+    "productivity",
+    "utilities",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
